@@ -1,0 +1,12 @@
+Port 3001 is unavailable (EADDRINUSE). Trying 3002...
+Port 3002 is unavailable (EADDRINUSE). Trying 3003...
+
+==============================================
+ MABASI COMPREHENSIVE SCHOOL MANAGEMENT SYSTEM
+==============================================
+ Local:  https://localhost:3003
+ LAN:    https://10.201.1.55:3003
+ Port:   3003
+ Database: data/school-management.db
+ Default admin: admin / Admin@1234
+==============================================
